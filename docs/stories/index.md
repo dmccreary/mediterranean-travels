@@ -1,11 +1,11 @@
 ---
 title: Graphic Novel Stories
-description: Twenty-two short graphic novels, 10 to 16 panels each, that bring the history, people, food and mysteries of the Eastern Mediterranean to life along the route from Istanbul to Athens.
+description: Twenty-four short graphic novels, 10 to 16 panels each, that bring the history, people, food and mysteries of the Eastern Mediterranean to life along the route from Istanbul to Athens.
 ---
 
 # Graphic Novel Stories
 
-These twenty-two short graphic novels follow the trip from Istanbul to
+These twenty-four short graphic novels follow the trip from Istanbul to
 Athens, so each one can be read the evening before or after standing in the
 place where it happened. Every story is built around something a traveler can
 actually see, and every one ends with a "Look Closer" pointer to a detail to
@@ -151,10 +151,22 @@ prompt that sits under it on each story's page.*
 
     Sponge divers sheltering from a storm find a sunken ship. In a crusted lump of its bronze, scientists find a 2,000-year-old machine of gears that predicted eclipses. Who built it?
 
+-   [![The Machine Nobody Could Make Again](./machine-nobody-could-make-again/cover.png){ loading=lazy }](machine-nobody-could-make-again/index.md)
+
+    **[22. The Machine Nobody Could Make Again](machine-nobody-could-make-again/index.md)** (16 panels)
+
+    Craftsmen, probably on Rhodes, build a box of bronze gears that predicts eclipses, and teach the skill only hand to hand. When the ship sinks and the workshops fall silent, nobody can make another for 1,500 years. A story about why knowledge must be written down and taught.
+
 -   [![The Day the Imam Fainted](./day-the-imam-fainted/cover.png){ loading=lazy }](day-the-imam-fainted/index.md)
 
-    **[22. The Day the Imam Fainted](day-the-imam-fainted/index.md)** (12 panels)
+    **[23. The Day the Imam Fainted](day-the-imam-fainted/index.md)** (12 panels)
 
     A stuffed eggplant so good, or so rich in olive oil, that an imam fainted. Follow the vegetable from Ottoman kitchens to Greek tavernas, and through the exchange of 1923 that carried recipes across the sea.
+
+-   [![The Oracle Who Was Never Wrong](./oracle-who-was-never-wrong/cover.png){ loading=lazy }](oracle-who-was-never-wrong/index.md)
+
+    **[24. The Oracle Who Was Never Wrong](oracle-who-was-never-wrong/index.md)** (16 panels)
+
+    A witty archaeologist named Daphne shows how Delphi sold the future for 1,100 years: two eagles and a stone navel, a hidden priestess, priests who edited the god, answers that could not lose, mountains of gold, earthquakes, and the quiet end.
 
 </div>

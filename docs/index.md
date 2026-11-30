@@ -69,7 +69,7 @@ Use the search bar to find a person, place, or dish.
 
     ---
 
-    Twenty-two short illustrated stories, one for each stop, from
+    Twenty-four short illustrated stories, one for each stop, from
     [the siege of 1453](stories/ships-over-the-hill/index.md) to
     [the Pythia's busy day](stories/pythias-busy-day/index.md). Find Glaux the
     little owl hidden in each one.

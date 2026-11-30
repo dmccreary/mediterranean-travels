@@ -19,7 +19,7 @@ Write the ideas to @docs/stories/story-ideas.md
 Note that each story will have 8-16 panels.
 
 -->
-These are twenty-two ideas for short graphic novels, each 8 to 16 panels long.
+These are twenty-three ideas for short graphic novels, each 8 to 16 panels long.
 They follow the trip from Istanbul to Athens, so a reader can meet each story
 the day before or the evening after standing in the place where it happened.
 Every story is built around something a traveler can actually see: a column
@@ -660,7 +660,41 @@ Athens.
 **Explore further.** [Antikythera Gears](../sims/antikythera-gears/index.md)
 and the appendix [Who Created the Antikythera Mechanism](../appendices/antikythera-mechanism.md).
 
-### 22. The Day the Imam Fainted
+### 22. The Machine Nobody Could Make Again
+
+**Chapter:** [12. Rhodes](../chapters/12-rhodes/index.md) and
+[20. Athens, Museums, Tutors, and the City Today](../chapters/20-athens-museums-city-today/index.md) ·
+**Setting:** Babylon, Rhodes and Antikythera in the 2nd and 1st centuries BCE;
+a medieval monastery; Song China; Athens from 1900 to today ·
+**Panels:** 16
+
+**Hook.** A Rhodian workshop builds the most advanced machine of the ancient
+world and teaches the skill only hand to hand. When the box sinks and the
+workshops fall silent, nobody can make another for about 1,500 years.
+
+**Panel beats:**
+
+- Panels 1–2: Babylonian scribes write the sky on clay for centuries;
+  Hipparchus builds on their records on Rhodes.
+- Panels 3–5: A master gear-maker teaches an apprentice by hand, they cut a
+  223-tooth gear, and they engrave a user's manual on the finished box.
+- Panels 6–8: The ship sinks off Antikythera; on land, Rome sacks Rhodes and
+  the skill disappears.
+- Panels 9–10: What survives is writing: Cicero's account under a monk's new
+  text, and Su Song's illustrated book that outlived his clock.
+- Panels 11–14: Sponge divers, Valerios Stais's gear, Price's X-rays and the
+  2005 CT scans that read the manual.
+- Panels 15–16: Students build gear models from published work; the
+  fragments in Athens today.
+
+**On the trip.** The harbor of Rhodes and the fragments in the National
+Archaeological Museum in Athens.
+
+**Explore further.** [Antikythera Gears](../sims/antikythera-gears/index.md),
+the appendix [Who Created the Antikythera Mechanism](../appendices/antikythera-mechanism.md)
+and the companion story 21.
+
+### 23. The Day the Imam Fainted
 
 **Chapter:** [21. Going Home](../chapters/21-going-home/index.md) ·
 **Setting:** Kitchens on both sides of the Aegean, 1600s to today ·
@@ -690,13 +724,45 @@ each side of the Aegean and compare.
 **Explore further.** [Reading Food in Layers](../sims/food-history-layers-sorter/index.md)
 and [Who Was Exchanged in 1923?](../sims/population-exchange-1923-cases/index.md)
 
+### 24. The Oracle Who Was Never Wrong
+
+**Chapter:** [17. The Oracle](../chapters/17-oracle/index.md) and
+[18. Delphi](../chapters/18-delphi/index.md) · **Setting:** Delphi, myth
+time to the 390s CE, framed by a tour today · **Panels:** 16
+
+**Hook.** Daphne, a witty archaeologist and guide, argues that the Delphians
+were the best marketers of the ancient world, and walks the travelers through
+the oracle's whole 1,100-year life, from founding myth to closing.
+
+**Panel beats:**
+
+- Panels 1–3: Meet Daphne. Zeus's two eagles meet over Parnassus; the
+  omphalos, the "belly button of the universe," becomes Delphi's logo.
+- Panels 4–5: A small town with no army sells its neutrality: slogans on the
+  temple, the Pythian Games, treasuries as billboards, and a VIP pass.
+- Panels 6–9: The hidden Pythia, the priests who edited her words, the
+  best-informed room in Greece, and answers that could not lose. A Myth or
+  Evidence? stamp: Fontenrose found the real answers mostly plain.
+- Panels 10–12: Eleven centuries in business, gold on every shelf, and the
+  Sacred Wars over who guards it.
+- Panels 13–15: The earthquake of 373 BCE and a stone donor wall; Sulla and
+  Nero empty the terraces; the Theodosian Decrees end the sacrifices.
+- Panel 16: Then and Now beside the omphalos copy: "Ask who is behind the
+  curtain."
+
+**On the trip.** The omphalos copy and the museum omphalos, the Athenian
+Treasury, the rival monuments near the entrance, the 4th-century temple.
+
+**Explore further.** [Can This Answer Lose?](../sims/oracle-answer-hedging-test/index.md)
+and [Eleven Centuries of the Oracle](../sims/delphi-oracle-strength-timeline/index.md)
+
 ## Crossover Characters and Objects
 
 | Who or what | Stories | Connection |
 |---|---|---|
 | Glaux | Every story | Hidden in one panel; closes each story with a detail to find |
 | Athena | 1, 18 | Patron goddess, then the giant statue inside the Parthenon |
-| The Delphi oracle | 17, 19, 20 | The "wooden wall," Socrates' wisdom, Croesus's mistake |
+| The Delphi oracle | 17, 19, 20, 24 | The "wooden wall," Socrates' wisdom, Croesus's mistake |
 | Francesco Morosini | 15, 18 | Surrenders Candia in 1669, shells the Parthenon in 1687 |
 | The Serpent Column | 17 | Made for Delphi after Plataea, now in Istanbul's Hippodrome |
 | Themistocles | 17, 19 | Hero of Salamis, then the target of ready-made ballots |

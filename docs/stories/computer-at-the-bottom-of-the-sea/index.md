@@ -364,7 +364,7 @@ Derek de Solla Price, the title of his 1974 study of the mechanism, based on the
 
 - **Chapter:** [20. Athens, Museums, Tutors, and the City Today](../../chapters/20-athens-museums-city-today/index.md)
 - **Where to look:** the fragments of the mechanism in the National Archaeological Museum in Athens; the bronze Antikythera Youth and other statues from the same wreck, shown in the museum's collection; the small dials and gear wheels visible on the broken faces of the fragments; any reconstruction model of the mechanism displayed nearby.
-- **Explore further:** [Antikythera Gears](../../sims/antikythera-gears/index.md) and the appendix [Who Created the Antikythera Mechanism](../../appendices/antikythera-mechanism.md).
+- **Explore further:** [Antikythera Gears](../../sims/antikythera-gears/index.md), the appendix [Who Created the Antikythera Mechanism](../../appendices/antikythera-mechanism.md), and the companion story [The Machine Nobody Could Make Again](../machine-nobody-could-make-again/index.md), which follows how the skill to build it was lost.
 - **Look Closer:** Glaux says: look at the broken face of the largest fragment and find the ring of tiny triangular teeth that Stais saw in 1902. Glaux was hiding in Panel 6, on a high windowsill of the museum storeroom, watching the cracked lump on the table.
 
 ## Characters and Style

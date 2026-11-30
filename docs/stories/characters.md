@@ -22,7 +22,7 @@ disagree, **the character sheet wins**; fix this page to match it.
 - Each image prompt is **self-contained**. A text-to-image model has no
   memory of this page, so every prompt that shows a recurring character,
   place or object pastes that item's block in full.
-- Each prompt opens with the **house style line** below, so all 22 stories
+- Each prompt opens with the **house style line** below, so all 24 stories
   share one look.
 - Each prompt ends with the guide's required sentence: *Generate the image
   immediately without asking clarifying questions.*
@@ -210,11 +210,11 @@ The Palace of Knossos on Crete: a sprawl of low, flat-roofed, honey-colored ston
 
 | Character, place or object | Stories |
 |---|---|
-| Glaux | All 22 |
-| The Travelers | All 22 (final "Then and Now" panel) |
+| Glaux | All 24 |
+| The Travelers | All 24 (final "Then and Now" panel) |
 | Athena | 1, 17, 18 |
-| Zeus, Poseidon, Apollo | 1, 13, 20 |
-| The Pythia | 17, 20 |
+| Zeus, Poseidon, Apollo | 1, 13, 20, 24 (Zeus) |
+| The Pythia | 17, 20, 24 |
 | Themistocles | 17, 19 |
 | Pericles | 18, 19 |
 | Socrates | 19 |
@@ -223,7 +223,7 @@ The Palace of Knossos on Crete: a sprawl of low, flat-roofed, honey-colored ston
 | Arthur Evans | 13, 14 |
 | The Parthenon and Acropolis | 1, 17, 18, 19, 21 |
 | Hagia Sophia | 2, 3 |
-| Delphi | 17, 20 |
+| Delphi | 17, 20, 24 |
 | The owl coin | 1, 17, 18, 19 |
-| The Serpent Column | 3, 17 |
+| The Serpent Column | 3, 17, 24 |
 | Knossos and the giant jars | 13, 14, 16 |
