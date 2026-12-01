@@ -1,7 +1,7 @@
 ---
 title: Wooden Walls - How a Riddle and a Fleet Saved Athens
 description: Delphi tells terrified Athens to trust a wooden wall. One politician says the wall is a fleet. Follow the Persian Wars from Marathon to Salamis, then to a bronze column now in Istanbul.
-image: /stories/wooden-walls/cover.png
+image: stories/wooden-walls/cover.png
 og:image: /stories/wooden-walls/cover.png
 twitter:image: /stories/wooden-walls/cover.png
 social:

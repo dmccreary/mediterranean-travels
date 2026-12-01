@@ -4,7 +4,7 @@ description: Hover over eight numbered parts of an Athenian trireme and the batt
 status: built
 hide:
   - toc
-image: /posters/trireme-at-salamis/trireme-at-salamis-thumb.jpg
+image: posters/trireme-at-salamis/trireme-at-salamis-thumb.jpg
 og:image: /posters/trireme-at-salamis/trireme-at-salamis-thumb.jpg
 twitter:image: /posters/trireme-at-salamis/trireme-at-salamis-thumb.jpg
 social:

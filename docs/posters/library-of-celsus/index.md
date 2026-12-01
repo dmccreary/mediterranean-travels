@@ -4,7 +4,7 @@ description: Hover over nine numbered parts of the Library of Celsus at Ephesus,
 status: built
 hide:
   - toc
-image: /posters/library-of-celsus/library-of-celsus-thumb.jpg
+image: posters/library-of-celsus/library-of-celsus-thumb.jpg
 og:image: /posters/library-of-celsus/library-of-celsus-thumb.jpg
 twitter:image: /posters/library-of-celsus/library-of-celsus-thumb.jpg
 social:

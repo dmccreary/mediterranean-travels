@@ -1,7 +1,7 @@
 ---
 title: "Into the Labyrinth: Theseus, Evans and the Red Columns of Knossos"
 description: "Follow Theseus and Ariadne's thread through the myth of the Labyrinth, then meet Arthur Evans, who rebuilt Knossos in red concrete. What did the Minoans make, and what did Evans imagine?"
-image: /stories/into-the-labyrinth/cover.png
+image: stories/into-the-labyrinth/cover.png
 og:image: /stories/into-the-labyrinth/cover.png
 twitter:image: /stories/into-the-labyrinth/cover.png
 social:

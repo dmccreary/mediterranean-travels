@@ -1,7 +1,7 @@
 ---
 title: "MicroSims"
 description: "A grid of all 68 interactive MicroSims in Mediterranean Travels - maps, timelines, sorters, and games for the places on our route."
-image: /sims/viking-cruise-map/viking-cruise-map.png
+image: sims/viking-cruise-map/viking-cruise-map.png
 og:image: /sims/viking-cruise-map/viking-cruise-map.png
 hide:
     toc

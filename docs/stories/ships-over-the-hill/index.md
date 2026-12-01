@@ -1,7 +1,7 @@
 ---
 title: Ships Over the Hill - The Fall of Constantinople, 1453
 description: When an iron chain blocks the Golden Horn, a twenty-one-year-old sultan sails his ships over a hill. Follow the siege that ended the Byzantine Empire and made Constantinople into Istanbul.
-image: /stories/ships-over-the-hill/cover.png
+image: stories/ships-over-the-hill/cover.png
 og:image: /stories/ships-over-the-hill/cover.png
 twitter:image: /stories/ships-over-the-hill/cover.png
 social:

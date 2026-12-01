@@ -1,7 +1,7 @@
 ---
 title: Pericles' Building Site - Who Paid for the Parthenon?
 description: Pericles spends the allies' treasury on a temple with almost no straight lines. Follow the Parthenon from quarry to cranes, through church, mosque and a 1687 explosion.
-image: /stories/pericles-building-site/cover.png
+image: stories/pericles-building-site/cover.png
 og:image: /stories/pericles-building-site/cover.png
 twitter:image: /stories/pericles-building-site/cover.png
 social:

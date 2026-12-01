@@ -2,7 +2,7 @@
 title: "Antikythera Gears"
 description: "Explore how gear tooth counts produce simplified Sun, Moon, and Mars cycles."
 status: built
-image: /sims/antikythera-gears/antikythera-gears.png
+image: sims/antikythera-gears/antikythera-gears.png
 og:image: /sims/antikythera-gears/antikythera-gears.png
 twitter:image: /sims/antikythera-gears/antikythera-gears.png
 social:

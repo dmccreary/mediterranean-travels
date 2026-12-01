@@ -8,17 +8,14 @@ site_description: 'A day-by-day travel guide for a November 2026 journey from Is
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/mediterranean-travels/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:title, og:description, og:image,
-# og:type, og:url, and twitter:* meta tags on every page using each page's
-# frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
-# media previews — works without `pip install "mkdocs-material[imaging]"`.
-# If the `social` plugin below is ever enabled, the same hook also rewrites
-# its auto-generated `/assets/images/social/...` URLs to point at the
-# declared cover image. Verify the result with `bk-check-social-cover`.
+# Hooks — runs local Python before/after page processing. Zensical does not
+# run `hooks:` at all, so the social-preview logic that used to live in
+# `plugins/social_override.py` has moved to `overrides/main.html` (a template
+# override, which works on both builders). This repo's only remaining hook is
+# a MkDocs-only guard that warns when the book is previewed with
+# `mkdocs serve` instead of `zensical serve` — see the file for why.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -134,6 +131,8 @@ nav:
       - FAQ Quality Report: learning-graph/faq-quality-report.md
       - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
       - Quiz Generation Report: learning-graph/quiz-generation-report.md
+      - Book Metrics: learning-graph/book-metrics.md
+      - Chapter Metrics: learning-graph/chapter-metrics.md
       - Mascot Test: learning-graph/mascot-test.md
       - Feature Checklist: learning-graph/feature-checklist.md
 
@@ -233,6 +232,7 @@ nav:
     - Overview: stories/index.md
     - Story Ideas: stories/story-ideas.md
     - Characters and House Style: stories/characters.md
+    - Mascot Character Sheet: img/mascot/character-sheet.md
     - "1. Glaux and the Gods Who Moved In": stories/gods-who-moved-in/index.md
     - "2. Halfdan Was Here": stories/halfdan-was-here/index.md
     - "3. Ships Over the Hill": stories/ships-over-the-hill/index.md
@@ -278,6 +278,7 @@ nav:
 theme:
   name: material
   custom_dir: overrides
+  variant: classic
   static_templates:
     - 404.html
   logo: img/logo.png  # 128px-tall copy of img/mascot/welcome.png
@@ -364,20 +365,18 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js
   - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js
 
-# Exclude prompt scratch files and TODOs from build/search/sitemap
+# Exclude prompt scratch files and TODOs from build/search/sitemap.
+# Substring-match globs (`**/*image-prompt*.md`), not prefix-anchored --
+# otherwise a file like `text-to-image-prompt.md` is silently never excluded.
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
-  **/cover-image-prompt.md
+  **/*image-prompt*.md
+  **/*image-prompts*.md
+  **/*cover-prompt*.md
+  **/*cover-image-prompt*.md
   **/TODO.md
+  **/TODO.txt
   posters/**/spec.md
   stories/**/spec.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:

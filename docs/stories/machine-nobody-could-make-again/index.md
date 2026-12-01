@@ -1,7 +1,7 @@
 ---
 title: "The Machine Nobody Could Make Again"
 description: "Craftsmen, probably on Rhodes, build a box of bronze gears that predicts eclipses. Then the ship sinks, the workshops fall silent, and for 1,500 years nobody knows how to make another."
-image: /stories/machine-nobody-could-make-again/cover.png
+image: stories/machine-nobody-could-make-again/cover.png
 og:image: /stories/machine-nobody-could-make-again/cover.png
 twitter:image: /stories/machine-nobody-could-make-again/cover.png
 social:

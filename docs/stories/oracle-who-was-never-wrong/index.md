@@ -1,7 +1,7 @@
 ---
 title: "The Oracle Who Was Never Wrong: How Delphi Sold the Future"
 description: "A witty archaeologist leads a tour of Delphi's 1,100-year run: two eagles, a stone navel, a hidden priestess, clever priests, mountains of gold, earthquakes, and the slow silence that ended it."
-image: /stories/oracle-who-was-never-wrong/cover.png
+image: stories/oracle-who-was-never-wrong/cover.png
 og:image: /stories/oracle-who-was-never-wrong/cover.png
 twitter:image: /stories/oracle-who-was-never-wrong/cover.png
 social:

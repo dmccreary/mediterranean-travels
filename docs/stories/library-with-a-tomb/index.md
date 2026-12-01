@@ -1,7 +1,7 @@
 ---
 title: The Library With a Tomb in the Basement
 description: A grieving son builds his father a library and lays him to rest beneath the reading room. Then the river quietly fills the harbor, and Ephesus slowly loses its sea. Look closer.
-image: /stories/library-with-a-tomb/cover.png
+image: stories/library-with-a-tomb/cover.png
 og:image: /stories/library-with-a-tomb/cover.png
 twitter:image: /stories/library-with-a-tomb/cover.png
 social:

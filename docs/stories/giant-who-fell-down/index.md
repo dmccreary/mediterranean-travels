@@ -1,7 +1,7 @@
 ---
 title: The Giant Who Fell Down
 description: Rhodes pays for a bronze giant by selling its enemy's abandoned siege machines. It stands for only about 54 years, lies broken for centuries, and is almost certainly not what you imagine.
-image: /stories/giant-who-fell-down/cover.png
+image: stories/giant-who-fell-down/cover.png
 og:image: /stories/giant-who-fell-down/cover.png
 twitter:image: /stories/giant-who-fell-down/cover.png
 social:

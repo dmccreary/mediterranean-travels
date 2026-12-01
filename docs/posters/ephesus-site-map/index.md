@@ -5,7 +5,7 @@ status: built
 hide:
   - navigation
   - toc
-image: /posters/ephesus-site-map/ephesus-site-map-thumb.jpg
+image: posters/ephesus-site-map/ephesus-site-map-thumb.jpg
 og:image: /posters/ephesus-site-map/ephesus-site-map-thumb.jpg
 twitter:image: /posters/ephesus-site-map/ephesus-site-map-thumb.jpg
 social:

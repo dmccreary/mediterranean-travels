@@ -4,7 +4,7 @@ description: Hover over nine numbered parts of an Ottoman mosque and its courtya
 status: built
 hide:
   - toc
-image: /posters/anatomy-of-a-mosque/anatomy-of-a-mosque-thumb.jpg
+image: posters/anatomy-of-a-mosque/anatomy-of-a-mosque-thumb.jpg
 og:image: /posters/anatomy-of-a-mosque/anatomy-of-a-mosque-thumb.jpg
 twitter:image: /posters/anatomy-of-a-mosque/anatomy-of-a-mosque-thumb.jpg
 social:

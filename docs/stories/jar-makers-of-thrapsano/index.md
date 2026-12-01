@@ -1,7 +1,7 @@
 ---
 title: The Jar Makers of Thrapsano - Crete's Giant Pots, 3,500 Years On
 description: In the Knossos storerooms stand clay jars taller than a person. In a Cretan village, potters still build them by hand. Follow one jar shape across about 3,500 years.
-image: /stories/jar-makers-of-thrapsano/cover.png
+image: stories/jar-makers-of-thrapsano/cover.png
 og:image: /stories/jar-makers-of-thrapsano/cover.png
 twitter:image: /stories/jar-makers-of-thrapsano/cover.png
 social:

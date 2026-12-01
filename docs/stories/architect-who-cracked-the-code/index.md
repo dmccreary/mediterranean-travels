@@ -1,7 +1,7 @@
 ---
 title: "The Architect Who Cracked the Code: Kober, Ventris and Linear B"
 description: "A palace fire bakes the clay tablets of Knossos hard, and 52 years later an architect and a Brooklyn teacher's index cards turn them into words. The secret turns out to be a count of sheep."
-image: /stories/architect-who-cracked-the-code/cover.png
+image: stories/architect-who-cracked-the-code/cover.png
 og:image: /stories/architect-who-cracked-the-code/cover.png
 twitter:image: /stories/architect-who-cracked-the-code/cover.png
 social:

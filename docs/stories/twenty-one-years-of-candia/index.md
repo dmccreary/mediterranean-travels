@@ -1,7 +1,7 @@
 ---
 title: "Twenty-One Years of Candia: The Siege That Would Not End"
 description: "One of the longest sieges in history: Venice holds walled Candia for 21 years until Francesco Morosini surrenders it in 1669, and the same man turns up in Athens eighteen years later."
-image: /stories/twenty-one-years-of-candia/cover.png
+image: stories/twenty-one-years-of-candia/cover.png
 og:image: /stories/twenty-one-years-of-candia/cover.png
 twitter:image: /stories/twenty-one-years-of-candia/cover.png
 social:

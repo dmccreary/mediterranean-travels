@@ -4,7 +4,7 @@ description: Hover over nine numbered parts of the Antikythera mechanism, the cr
 status: built
 hide:
   - toc
-image: /posters/antikythera-opened/antikythera-opened-thumb.jpg
+image: posters/antikythera-opened/antikythera-opened-thumb.jpg
 og:image: /posters/antikythera-opened/antikythera-opened-thumb.jpg
 twitter:image: /posters/antikythera-opened/antikythera-opened-thumb.jpg
 social:

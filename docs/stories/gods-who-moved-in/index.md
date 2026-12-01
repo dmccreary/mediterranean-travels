@@ -1,7 +1,7 @@
 ---
 title: Glaux and the Gods Who Moved In
 description: Glaux the little owl guides you through Athena's odd birth, her olive-tree duel with Poseidon, and how an owl ended up on the silver money of Athens, so you know the gods before the trip.
-image: /stories/gods-who-moved-in/cover.png
+image: stories/gods-who-moved-in/cover.png
 og:image: /stories/gods-who-moved-in/cover.png
 twitter:image: /stories/gods-who-moved-in/cover.png
 social:

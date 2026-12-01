@@ -2,7 +2,7 @@
 title: Roman Bath and Turkish Hamam
 description: Hover over and click two stacked floor plans, a Roman bath above and a Turkish hamam below, to compare five stages of the bath and see where the match breaks, then test yourself in Quiz mode.
 status: built
-image: /posters/bath-and-hamam/bath-and-hamam-thumb.jpg
+image: posters/bath-and-hamam/bath-and-hamam-thumb.jpg
 og:image: /posters/bath-and-hamam/bath-and-hamam-thumb.jpg
 twitter:image: /posters/bath-and-hamam/bath-and-hamam-thumb.jpg
 social:

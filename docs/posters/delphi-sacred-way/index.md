@@ -4,7 +4,7 @@ description: Hover over nine places on the Delphi hillside, in the order a visit
 status: built
 hide:
   - toc
-image: /posters/delphi-sacred-way/delphi-sacred-way-thumb.jpg
+image: posters/delphi-sacred-way/delphi-sacred-way-thumb.jpg
 og:image: /posters/delphi-sacred-way/delphi-sacred-way-thumb.jpg
 twitter:image: /posters/delphi-sacred-way/delphi-sacred-way-thumb.jpg
 social:

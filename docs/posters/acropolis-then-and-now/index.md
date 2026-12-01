@@ -2,7 +2,7 @@
 title: The Acropolis, Then and Now
 description: Hover over and click two aerial views of the Acropolis, about 406 BCE and today, to compare five monuments and what has been lost, rebuilt, or removed on purpose, then test yourself in Quiz mode.
 status: built
-image: /posters/acropolis-then-and-now/acropolis-then-and-now-thumb.jpg
+image: posters/acropolis-then-and-now/acropolis-then-and-now-thumb.jpg
 og:image: /posters/acropolis-then-and-now/acropolis-then-and-now-thumb.jpg
 twitter:image: /posters/acropolis-then-and-now/acropolis-then-and-now-thumb.jpg
 social:

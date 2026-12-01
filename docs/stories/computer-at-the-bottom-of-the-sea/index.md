@@ -1,7 +1,7 @@
 ---
 title: The Computer at the Bottom of the Sea
 description: Sponge divers sheltering from a storm find a sunken ship. In a crusted lump of its bronze, scientists find a 2,000-year-old machine of gears that predicted eclipses. Who built it?
-image: /stories/computer-at-the-bottom-of-the-sea/cover.png
+image: stories/computer-at-the-bottom-of-the-sea/cover.png
 og:image: /stories/computer-at-the-bottom-of-the-sea/cover.png
 twitter:image: /stories/computer-at-the-bottom-of-the-sea/cover.png
 social:

@@ -4,7 +4,7 @@ description: Hover over eight numbered parts of the Hagia Sophia dome in cross-s
 status: built
 hide:
   - toc
-image: /posters/hagia-sophia-dome/hagia-sophia-dome-thumb.jpg
+image: posters/hagia-sophia-dome/hagia-sophia-dome-thumb.jpg
 og:image: /posters/hagia-sophia-dome/hagia-sophia-dome-thumb.jpg
 twitter:image: /posters/hagia-sophia-dome/hagia-sophia-dome-thumb.jpg
 social:

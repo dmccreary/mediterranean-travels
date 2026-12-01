@@ -1,7 +1,7 @@
 ---
 title: The Pythia's Busy Day
 description: Follow a nervous farmer and a king's envoys through consultation day at Delphi, from a cold spring and a trembling goat to an answer that ruins an empire, and a question asked of a chatbot today.
-image: /stories/pythias-busy-day/cover.png
+image: stories/pythias-busy-day/cover.png
 og:image: /stories/pythias-busy-day/cover.png
 twitter:image: /stories/pythias-busy-day/cover.png
 social:

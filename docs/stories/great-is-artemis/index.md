@@ -1,7 +1,7 @@
 ---
 title: Great Is Artemis! Paul, the Silversmiths and the Riot in Ephesus
 description: A tentmaker teaches in a borrowed lecture hall, and two years later a city shouts for two hours. Meet Paul, Demetrius and the town clerk in Ephesus, and see why his letters outlived the temple.
-image: /stories/great-is-artemis/cover.png
+image: stories/great-is-artemis/cover.png
 og:image: /stories/great-is-artemis/cover.png
 twitter:image: /stories/great-is-artemis/cover.png
 social:

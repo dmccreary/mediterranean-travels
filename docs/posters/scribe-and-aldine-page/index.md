@@ -2,7 +2,7 @@
 title: A Scribe's Page and an Aldine Page
 description: Hover over and click six paired scenes comparing a hand-copied Byzantine page with a small Aldine printed page, to see surface, hand or type, size, who made it, how long it took, and who could own one, then test yourself in Quiz mode.
 status: built
-image: /posters/scribe-and-aldine-page/scribe-and-aldine-page-thumb.jpg
+image: posters/scribe-and-aldine-page/scribe-and-aldine-page-thumb.jpg
 og:image: /posters/scribe-and-aldine-page/scribe-and-aldine-page-thumb.jpg
 twitter:image: /posters/scribe-and-aldine-page/scribe-and-aldine-page-thumb.jpg
 social:

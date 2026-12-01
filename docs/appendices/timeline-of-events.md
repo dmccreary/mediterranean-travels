@@ -15,7 +15,7 @@ period lengths and the gaps between events. Events appear as the questions are
 answered, and all 29 appear after the last one. Click any event to read about
 it and follow the link to its chapter.
 
-<iframe src="../../sims/eastern-med-events-timeline/main.html" height="676px" width="100%" scrolling="no"></iframe>
+<iframe src="../sims/eastern-med-events-timeline/main.html" height="676px" width="100%" scrolling="no"></iframe>
 
 [Run the Events of the Eastern Mediterranean Timeline MicroSim Fullscreen](../sims/eastern-med-events-timeline/main.html){ .md-button .md-button--primary }
 

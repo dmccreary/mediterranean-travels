@@ -1,7 +1,7 @@
 ---
 title: Halfdan Was Here - Hagia Sophia's Norse Graffiti
 description: Justinian builds the biggest dome in the world, and about five hundred years later a bored Norse guard scratches his name into its marble railing. Find the runes, and meet the builders.
-image: /stories/halfdan-was-here/cover.png
+image: stories/halfdan-was-here/cover.png
 og:image: /stories/halfdan-was-here/cover.png
 twitter:image: /stories/halfdan-was-here/cover.png
 social:

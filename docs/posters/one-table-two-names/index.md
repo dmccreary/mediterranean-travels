@@ -2,7 +2,7 @@
 title: One Table, Two Names
 description: Hover over and click six pairs of dishes on one table, Turkish above and Greek below, to learn both names and what the two kitchens share, then test yourself in Quiz mode.
 status: built
-image: /posters/one-table-two-names/one-table-two-names-thumb.jpg
+image: posters/one-table-two-names/one-table-two-names-thumb.jpg
 og:image: /posters/one-table-two-names/one-table-two-names-thumb.jpg
 twitter:image: /posters/one-table-two-names/one-table-two-names-thumb.jpg
 social:

@@ -4,7 +4,7 @@ description: Hover over eight numbered parts of the old Hippodrome square in Ist
 status: built
 hide:
   - toc
-image: /posters/hippodrome-walk/hippodrome-walk-thumb.jpg
+image: posters/hippodrome-walk/hippodrome-walk-thumb.jpg
 og:image: /posters/hippodrome-walk/hippodrome-walk-thumb.jpg
 twitter:image: /posters/hippodrome-walk/hippodrome-walk-thumb.jpg
 social:

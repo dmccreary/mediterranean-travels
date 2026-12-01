@@ -1,7 +1,7 @@
 ---
 title: The Knights' Last Stand
 description: For two centuries a military order holds Rhodes. In 1522 Suleiman arrives with an army, and after six months of tunnels and cannon the siege ends in an honorable surrender and a surprising rebuild.
-image: /stories/knights-last-stand/cover.png
+image: stories/knights-last-stand/cover.png
 og:image: /stories/knights-last-stand/cover.png
 twitter:image: /stories/knights-last-stand/cover.png
 social:

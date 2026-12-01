@@ -2,7 +2,7 @@
 title: Five Classrooms Across Three Thousand Years
 description: Hover over and click five classrooms from the route, from the Lyceum to a modern tutor, to see who was inside and who was left outside, then test yourself in Quiz mode.
 status: built
-image: /posters/five-classrooms/five-classrooms-card.png
+image: posters/five-classrooms/five-classrooms-card.png
 og:image: /posters/five-classrooms/five-classrooms-card.png
 twitter:image: /posters/five-classrooms/five-classrooms-card.png
 social:

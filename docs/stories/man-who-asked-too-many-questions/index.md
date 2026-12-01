@@ -1,7 +1,7 @@
 ---
 title: The Man Who Asked Too Many Questions
 description: An oracle says no one is wiser than Socrates, so he questions everyone in the Athenian Agora to prove it wrong, in a democracy run by raffles and broken pots, and the city eventually puts him on trial.
-image: /stories/man-who-asked-too-many-questions/cover.png
+image: stories/man-who-asked-too-many-questions/cover.png
 og:image: /stories/man-who-asked-too-many-questions/cover.png
 twitter:image: /stories/man-who-asked-too-many-questions/cover.png
 social:
