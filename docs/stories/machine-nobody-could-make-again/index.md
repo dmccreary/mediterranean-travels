@@ -6,6 +6,8 @@ og:image: /stories/machine-nobody-could-make-again/cover.png
 twitter:image: /stories/machine-nobody-could-make-again/cover.png
 social:
    cards: false
+hide:
+   toc
 ---
 
 # The Machine Nobody Could Make Again

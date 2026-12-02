@@ -1,6 +1,8 @@
 ---
 title: Graphic Novel Stories
 description: Twenty-four short graphic novels, 10 to 16 panels each, that bring the history, people, food and mysteries of the Eastern Mediterranean to life along the route from Istanbul to Athens.
+hide:
+    toc
 ---
 
 # Graphic Novel Stories
