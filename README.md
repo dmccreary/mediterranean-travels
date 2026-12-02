@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/mediterranean-travels/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -104,6 +105,7 @@ This project uses MkDocs with the Material theme:
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical   # the new one
 ```
 
 ### Build and Serve Locally
@@ -112,23 +114,23 @@ Build the site, treating broken links and missing files as errors:
 
 ```bash
 mkdocs build --strict
+# or: zensical build -s
 ```
 
 Serve locally with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Then open `http://localhost:8000/mediterranean-travels/` in your browser.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -191,6 +193,7 @@ This guide is built on open source tools:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator for documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Leaflet](https://leafletjs.com/)** — Interactive maps
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content generation
 - **[GitHub Pages](https://pages.github.com/)** — Free hosting for open source projects
